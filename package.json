@@ -1,0 +1,44 @@
+{
+  "name": "y2k-chrome-icons",
+  "displayName": "Y2K Chrome Icons",
+  "description": "Photoreal silver, pearl and crystal Y2K file and folder icons.",
+  "version": "1.0.2",
+  "publisher": "Bismxrckz",
+  "license": "MIT",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "y2k-chrome-icons",
+        "label": "Y2K Chrome Icons",
+        "path": "./y2k-chrome-icon-theme.json"
+      }
+    ]
+  },
+  "keywords": [
+    "y2k",
+    "icon theme",
+    "file icons",
+    "chrome",
+    "silver",
+    "pearl"
+  ],
+  "galleryBanner": {
+    "color": "#16161a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bismvrckz/Y2K-Chrome-Icons"
+  },
+  "homepage": "https://github.com/Bismvrckz/Y2K-Chrome-Icons",
+  "bugs": {
+    "url": "https://github.com/Bismvrckz/Y2K-Chrome-Icons/issues"
+  }
+}
